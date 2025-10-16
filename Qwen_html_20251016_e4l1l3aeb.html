@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agencia de IA - Transforma tu atención al cliente</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6366f1',
+            secondary: '#8b5cf6',
+            background: '#0f172a',
+            card: '#1e293b',
+            foreground: '#f8fafc',
+            muted: '#94a3b8',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+    .animate-fade-in {
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+    .animate-fade-in-up {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s forwards;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .counter {
+      display: inline-block;
+    }
+  </style>
+</head>
+<body class="bg-background text-foreground">
+
+  <!-- Hero Section -->
+  <section class="py-20 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">
+        Transforma tu atención al cliente con <span class="text-secondary">IA</span>
+      </h1>
+      <p class="text-lg md:text-xl text-muted max-w-2xl mx-auto mb-10 animate-fade-in" style="animation-delay: 0.2s">
+        Mejora tu tasa de conversión y reduce tiempos de respuesta con soluciones inteligentes que atienden 24/7.
+      </p>
+      <button class="bg-secondary text-white px-8 py-3 rounded-lg font-medium hover:bg-indigo-500 transition-all animate-fade-in" style="animation-delay: 0.4s">
+        Solicitar demostración
+      </button>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-10 bg-gradient-to-r from-indigo-900/30 to-purple-900/30">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div class="animate-fade-in-up">
+        <div class="text-4xl font-bold text-secondary counter" data-target="24">0</div>
+        <p class="text-muted">Horas de atención</p>
+      </div>
+      <div class="animate-fade-in-up" style="animation-delay: 0.1s">
+        <div class="text-4xl font-bold text-secondary counter" data-target="40">0</div>
+        <p class="text-muted">Aumento en conversión</p>
+      </div>
+      <div class="animate-fade-in-up" style="animation-delay: 0.2s">
+        <div class="text-4xl font-bold text-secondary counter" data-target="70">0</div>
+        <p class="text-muted">Reducción de costos</p>
+      </div>
+      <div class="animate-fade-in-up" style="animation-delay: 0.3s">
+        <div class="text-4xl font-bold text-secondary counter" data-target="100">0</div>
+        <p class="text-muted">Personalización</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-4 text-center mb-16">
+      <h2 class="text-3xl md:text-5xl font-bold mb-4 animate-fade-in">
+        Beneficios que impulsan tu negocio
+      </h2>
+      <p class="text-lg text-muted">
+        Tecnología de vanguardia que se traduce en resultados medibles desde el primer día
+      </p>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-card/50 backdrop-blur border border-border rounded-xl p-6 hover:shadow-xl transition-all animate-fade-in-up">
+        <div class="w-14 h-14 rounded-lg bg-indigo-900/20 flex items-center justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-secondary">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Respuestas instantáneas 24/7</h3>
+        <p class="text-muted">Tu equipo de IA nunca duerme. Atiende a tus clientes en cualquier momento.</p>
+      </div>
+
+      <div class="bg-card/50 backdrop-blur border border-border rounded-xl p-6 hover:shadow-xl transition-all animate-fade-in-up" style="animation-delay: 0.1s">
+        <div class="w-14 h-14 rounded-lg bg-indigo-900/20 flex items-center justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-secondary">
+            <line x1="12" y1="20" x2="12" y2="10"/><polyline points="18 14 12 20 6 14"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Aumento comprobado en conversión</h3>
+        <p class="text-muted">Hasta 40% más de ventas gracias a respuestas personalizadas.</p>
+      </div>
+
+      <div class="bg-card/50 backdrop-blur border border-border rounded-xl p-6 hover:shadow-xl transition-all animate-fade-in-up" style="animation-delay: 0.2s">
+        <div class="w-14 h-14 rounded-lg bg-indigo-900/20 flex items-center justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-secondary">
+            <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Reducción de costos operativos</h3>
+        <p class="text-muted">Disminuye hasta un 70% los gastos en atención al cliente.</p>
+      </div>
+
+      <div class="bg-card/50 backdrop-blur border border-border rounded-xl p-6 hover:shadow-xl transition-all animate-fade-in-up" style="animation-delay: 0.3s">
+        <div class="w-14 h-14 rounded-lg bg-indigo-900/20 flex items-center justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-secondary">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold mb-3">Personalización en tiempo real</h3>
+        <p class="text-muted">Cada interacción se adapta al cliente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="py-20 text-center">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">
+        ¿Listo para convertir más clientes con IA?
+      </h2>
+      <p class="text-lg text-muted max-w-xl mx-auto mb-10">
+        Solicita una demostración gratuita y descubre cómo mejorar tu atención al cliente hoy mismo.
+      </p>
+      <button class="bg-secondary text-white px-8 py-3 rounded-lg font-medium hover:bg-indigo-500 transition-all">
+        Solicitar demostración
+      </button>
+    </div>
+  </section>
+
+  <script>
+    // Animación de conteo numérico
+    document.addEventListener("DOMContentLoaded", () => {
+      const counters = document.querySelectorAll('.counter');
+      const speed = 200; // Velocidad de conteo
+
+      counters.forEach(counter => {
+        const updateCount = () => {
+          const target = +counter.getAttribute('data-target');
+          const count = +counter.innerText;
+
+          const increment = target / speed;
+          if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(updateCount, 1);
+          } else {
+            counter.innerText = target;
+          }
+        };
+
+        // Disparar conteo al hacer scroll hacia la sección
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              updateCount();
+              observer.unobserve(counter);
+            }
+          });
+        }, { threshold: 0.5 });
+
+        observer.observe(counter);
+      });
+    });
+  </script>
+</body>
+</html>
